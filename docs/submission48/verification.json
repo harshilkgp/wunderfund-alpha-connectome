@@ -1,0 +1,165 @@
+{
+  "independent_streaming_rows": 80000,
+  "sequences": [
+    {
+      "group": 1,
+      "rows": 20000,
+      "max_error": 0.0014410018920898438,
+      "error_quantile99": 1.616764348000288e-05,
+      "error_over3e4_fraction": 5.024873121953671e-05,
+      "target_metric_delta": [
+        -2.2208369032661324e-08,
+        7.855409573931382e-07
+      ],
+      "changed_fraction_vs42": 1.0
+    },
+    {
+      "group": 2,
+      "rows": 20000,
+      "max_error": 0.00047825276851654053,
+      "error_quantile99": 1.2099510058760643e-05,
+      "error_over3e4_fraction": 5.024873121953671e-05,
+      "target_metric_delta": [
+        6.143541930736518e-08,
+        -1.697589013804901e-08
+      ],
+      "changed_fraction_vs42": 1.0
+    },
+    {
+      "group": 101,
+      "rows": 20000,
+      "max_error": 0.0001214742660522461,
+      "error_quantile99": 1.42750795930624e-05,
+      "error_over3e4_fraction": 0.0,
+      "target_metric_delta": [
+        9.58604423617615e-08,
+        7.709558980106834e-08
+      ],
+      "changed_fraction_vs42": 1.0
+    },
+    {
+      "group": 1001,
+      "rows": 20000,
+      "max_error": 8.26120376586914e-05,
+      "error_quantile99": 1.0318995919078588e-05,
+      "error_over3e4_fraction": 0.0,
+      "target_metric_delta": [
+        -6.897781457126939e-08,
+        -1.945234933131701e-07
+      ],
+      "changed_fraction_vs42": 1.0
+    }
+  ],
+  "global_target_metric_delta": [
+    -5.374000133784307e-10,
+    2.1171357889038234e-08
+  ],
+  "reset_and_sequence_id_invariance": "bitexact",
+  "skipped_output_state_updates": "bitexact",
+  "future_suffix_causality": "bitexact",
+  "warmup_finite_shape_dtype": "passed",
+  "python311_syntax": "passed",
+  "cold_seconds": 69.84552259999327,
+  "cold_cpu_seconds": 67.765625,
+  "no_inference_targets_or_mask": true,
+  "payload_fingerprint": "20b2045621df3d8d9bf49123079e2ba8c715a707c51333473ae3eddff6f25678",
+  "runtime": {
+    "one_logical_cpu": [
+      0
+    ],
+    "one_blas_thread": true,
+    "project_training_or_evaluation_concurrency": false,
+    "paired_trials": 9,
+    "control": "Previously scored42 at0.65572",
+    "control_sha256": "69f301b5bfbcb3b179c5eeb0ccc111525082e1fa4227176335efba67d4a61229",
+    "cold_seconds": 69.84552259999327,
+    "control_cold_seconds": 63.251995200058445,
+    "microseconds_per_row": {
+      "confirmed42": [
+        169.2734200041741,
+        166.3933250005357,
+        167.01248500030488,
+        166.78709000116214,
+        167.36348000122234,
+        167.90554500184953,
+        163.18229000316933,
+        170.031205000123,
+        169.4309799990151
+      ],
+      "selected": [
+        163.10317000024952,
+        163.16713499836624,
+        164.29349000100046,
+        162.47839499847032,
+        308.749030000763,
+        164.9006650026422,
+        162.9475200024899,
+        165.3451149992179,
+        166.90660499734804
+      ]
+    },
+    "median_us": {
+      "confirmed42": 167.36348000122234,
+      "selected": 164.29349000100046
+    },
+    "paired_ratios": [
+      0.9635486185381471,
+      0.9806110611578975,
+      0.9837198099333745,
+      0.9741664957242087,
+      1.8447813704549407,
+      0.9821037476804341,
+      0.998561302205804,
+      0.9724398236141318,
+      0.985100865250961
+    ],
+    "conservative_ratio_to42": 0.985100865250961,
+    "historical42_callback_minutes": 56.77983899384601,
+    "control_normalized_minutes": 57.09796056498118,
+    "raw_current_host_minutes": 109.05015047732353,
+    "local_runtime_screen_passed": true,
+    "limitation": "Windows matched-control estimate; actual Linux scorer and I/O runtime unmeasured",
+    "payload_fingerprint": "20b2045621df3d8d9bf49123079e2ba8c715a707c51333473ae3eddff6f25678"
+  },
+  "native_audit": {
+    "official": {
+      "t0": 0.6773847747895617,
+      "t1": 0.6859613185519134,
+      "weighted_pearson": 0.6816730466707376
+    },
+    "reference42": {
+      "t0": 0.6773635267074924,
+      "t1": 0.6858206733461522,
+      "weighted_pearson": 0.6815921000268224
+    },
+    "every20": {
+      "t0": 0.5080374767987393,
+      "t1": 0.5055337382854205,
+      "weighted_pearson": 0.5067856075420799
+    },
+    "reference42_every20": {
+      "t0": 0.5080448793091388,
+      "t1": 0.5054911322711312,
+      "weighted_pearson": 0.5067680057901349
+    },
+    "gain_vs42": 8.09466439152251e-05,
+    "every20_gain_vs42": 1.760175194498448e-05,
+    "paired_interval95_vs42": [
+      4.52826215648905e-06,
+      0.0001591726353071615
+    ],
+    "full_context_rows": 18720000,
+    "scored_rows": 1762328,
+    "sequences": 936,
+    "callback_kernel_parity": "bitexact20k_after_warmup",
+    "target_score_delta_from_offline_reference": [
+      -4.430843691949349e-09,
+      9.434399372842961e-09
+    ],
+    "quality_gate_passed": true,
+    "payload_fingerprint": "20b2045621df3d8d9bf49123079e2ba8c715a707c51333473ae3eddff6f25678",
+    "limitation": "Historical validation reuse; baseline moments use the independent offline42 reference; public gains and Linux runtime unmeasured",
+    "retuning": false,
+    "public_score": null
+  }
+}

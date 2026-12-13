@@ -1,0 +1,249 @@
+{
+  "candidate": "submission48",
+  "approach": "Broader fitting, compact neural readout and conditional shallow trees",
+  "parent_archive": "submission42.zip",
+  "parent_sha256": "69f301b5bfbcb3b179c5eeb0ccc111525082e1fa4227176335efba67d4a61229",
+  "parent_confirmed_public_score": 0.65572,
+  "selection": {
+    "base": {
+      "option": {
+        "kind": "distilled",
+        "key": "distilled_epoch2_factor0.25",
+        "epoch": 2,
+        "factor": 0.25,
+        "forest": false,
+        "name": "distilled_epoch2_factor0.25_forest0"
+      },
+      "official": {
+        "t0": 0.6790108426789266,
+        "t1": 0.6776330523699663,
+        "weighted_pearson": 0.6783219475244464
+      },
+      "every20": {
+        "t0": 0.5081173852981369,
+        "t1": 0.5127912990892054,
+        "weighted_pearson": 0.5104543421936711
+      },
+      "gain": 3.200285231419464e-05,
+      "every20_gain": -4.550071460052152e-05
+    },
+    "correction": {
+      "option": {
+        "basis": "adapted",
+        "family": "none",
+        "trees": 0,
+        "blend": 0.0,
+        "name": "adapted_base"
+      },
+      "official": {
+        "t0": 0.6790108426789266,
+        "t1": 0.6776330523699663,
+        "weighted_pearson": 0.6783219475244464
+      },
+      "every20": {
+        "t0": 0.5081173852981369,
+        "t1": 0.5127912990892054,
+        "weighted_pearson": 0.5104543421936711
+      },
+      "gain": 3.200285231419464e-05,
+      "every20_gain": -4.550071460052152e-05
+    },
+    "reference": {
+      "t0": 0.6790038673749555,
+      "t1": 0.6775760219693088,
+      "weighted_pearson": 0.6782899446721322
+    },
+    "reference_every20": {
+      "t0": 0.5082475211364568,
+      "t1": 0.5127521646800864,
+      "weighted_pearson": 0.5104998429082717
+    },
+    "sequence_count": 468,
+    "audit_seen": false,
+    "public_score": null,
+    "model_hashes": {
+      "submission42.zip": "69f301b5bfbcb3b179c5eeb0ccc111525082e1fa4227176335efba67d4a61229",
+      "submission37\\neural_weights.npz": "ba07cd6c8da729b85cd2abea9bc4a128aac85396ae15ed12dc0fbe83eb302786",
+      "runs\\v38_42_batch\\42_target0.txt": "ae1846e1079239cfaaa5ccae8c14874a2eb21f0e56ab3433ff7c537c50759758",
+      "runs\\v38_42_batch\\42_target1.txt": "24f5cf45facd331bdb7a5e238e240cd763de09860ee609d97e4a09ec548541e3",
+      "runs\\v48_research\\distilled_epoch2.pt": "6e296bbfc523f2ac659f6a4affc2d05bfa97c70b8a50d5108c460035924df642"
+    }
+  },
+  "audit": {
+    "official": {
+      "t0": 0.6773847792204054,
+      "t1": 0.6859613091175141,
+      "weighted_pearson": 0.6816730441689598
+    },
+    "reference42": {
+      "t0": 0.6773635265591493,
+      "t1": 0.685820673208533,
+      "weighted_pearson": 0.6815920998838412
+    },
+    "every20": {
+      "t0": 0.5080374628490436,
+      "t1": 0.5055337052738483,
+      "weighted_pearson": 0.5067855840614459
+    },
+    "reference42_every20": {
+      "t0": 0.5080448804461349,
+      "t1": 0.5054911295324973,
+      "weighted_pearson": 0.5067680049893162
+    },
+    "gain_vs42": 8.094428511862262e-05,
+    "every20_gain_vs42": 1.7579072129736417e-05,
+    "paired_interval95_vs42": [
+      5.985707789854523e-06,
+      0.0001572815654818843
+    ],
+    "paired_every20_interval95_vs42": [
+      -4.557197659298962e-05,
+      7.93157933179994e-05
+    ],
+    "sequences": 936,
+    "bootstrap_samples": 2000,
+    "quality_gate_passed": true,
+    "frozen_selection_sha256": "47d6c44ed168f5ba285e01e06620d5e05008d09d409b8074db975b3518e01b28",
+    "public_score": null,
+    "limitation": "Historical validation reuse and inherited original holdout label exposure; interval is descriptive and is not a guarantee of public or private gains; no audit retuning"
+  },
+  "training_cache": {
+    "rows": 1651042,
+    "original_rows": 1221888,
+    "dense_valid_rows": 429154,
+    "original_fitting_sequences": 9546,
+    "valid_fitting_sequences": 469,
+    "new_selection_or_audit_labels": false,
+    "original_source_multiplier": 0.0625,
+    "prior_original_rows": 305472
+  },
+  "total_shallow_trees_per_target": 0,
+  "new_innovation_coordinates": [],
+  "teacher_deployed": false,
+  "external_data": false,
+  "inference_targets_or_mask": false,
+  "public_score": null,
+  "runtime_layout": "Same learned coefficients; zero input padding; contiguous small matrices, as previously verified in43-47",
+  "limitation": "Validation historically reused; public/private gains and actual Linux runtime unmeasured",
+  "runtime": {
+    "one_logical_cpu": [
+      0
+    ],
+    "one_blas_thread": true,
+    "project_training_or_evaluation_concurrency": false,
+    "paired_trials": 9,
+    "control": "Previously scored42 at0.65572",
+    "control_sha256": "69f301b5bfbcb3b179c5eeb0ccc111525082e1fa4227176335efba67d4a61229",
+    "cold_seconds": 69.84552259999327,
+    "control_cold_seconds": 63.251995200058445,
+    "microseconds_per_row": {
+      "confirmed42": [
+        169.2734200041741,
+        166.3933250005357,
+        167.01248500030488,
+        166.78709000116214,
+        167.36348000122234,
+        167.90554500184953,
+        163.18229000316933,
+        170.031205000123,
+        169.4309799990151
+      ],
+      "selected": [
+        163.10317000024952,
+        163.16713499836624,
+        164.29349000100046,
+        162.47839499847032,
+        308.749030000763,
+        164.9006650026422,
+        162.9475200024899,
+        165.3451149992179,
+        166.90660499734804
+      ]
+    },
+    "median_us": {
+      "confirmed42": 167.36348000122234,
+      "selected": 164.29349000100046
+    },
+    "paired_ratios": [
+      0.9635486185381471,
+      0.9806110611578975,
+      0.9837198099333745,
+      0.9741664957242087,
+      1.8447813704549407,
+      0.9821037476804341,
+      0.998561302205804,
+      0.9724398236141318,
+      0.985100865250961
+    ],
+    "conservative_ratio_to42": 0.985100865250961,
+    "historical42_callback_minutes": 56.77983899384601,
+    "control_normalized_minutes": 57.09796056498118,
+    "raw_current_host_minutes": 109.05015047732353,
+    "local_runtime_screen_passed": true,
+    "limitation": "Windows matched-control estimate; actual Linux scorer and I/O runtime unmeasured",
+    "payload_fingerprint": "20b2045621df3d8d9bf49123079e2ba8c715a707c51333473ae3eddff6f25678"
+  },
+  "native_audit": {
+    "official": {
+      "t0": 0.6773847747895617,
+      "t1": 0.6859613185519134,
+      "weighted_pearson": 0.6816730466707376
+    },
+    "reference42": {
+      "t0": 0.6773635267074924,
+      "t1": 0.6858206733461522,
+      "weighted_pearson": 0.6815921000268224
+    },
+    "every20": {
+      "t0": 0.5080374767987393,
+      "t1": 0.5055337382854205,
+      "weighted_pearson": 0.5067856075420799
+    },
+    "reference42_every20": {
+      "t0": 0.5080448793091388,
+      "t1": 0.5054911322711312,
+      "weighted_pearson": 0.5067680057901349
+    },
+    "gain_vs42": 8.09466439152251e-05,
+    "every20_gain_vs42": 1.760175194498448e-05,
+    "paired_interval95_vs42": [
+      4.52826215648905e-06,
+      0.0001591726353071615
+    ],
+    "full_context_rows": 18720000,
+    "scored_rows": 1762328,
+    "sequences": 936,
+    "callback_kernel_parity": "bitexact20k_after_warmup",
+    "target_score_delta_from_offline_reference": [
+      -4.430843691949349e-09,
+      9.434399372842961e-09
+    ],
+    "quality_gate_passed": true,
+    "payload_fingerprint": "20b2045621df3d8d9bf49123079e2ba8c715a707c51333473ae3eddff6f25678",
+    "limitation": "Historical validation reuse; baseline moments use the independent offline42 reference; public gains and Linux runtime unmeasured",
+    "retuning": false,
+    "public_score": null
+  },
+  "original_holdout": {
+    "candidate": {
+      "t0": 0.4506761939105424,
+      "t1": 0.470582511687046,
+      "weighted_pearson": 0.46062935279879424
+    },
+    "reference42": {
+      "t0": 0.4507475936722023,
+      "t1": 0.47065988947073606,
+      "weighted_pearson": 0.4607037415714692
+    },
+    "gain_vs42": -7.438877267496036e-05,
+    "paired_interval95_vs42": [
+      -0.00016884671150420582,
+      2.366536516311684e-05
+    ],
+    "sequences": 1061,
+    "rows": 271616,
+    "inherited_backbone_label_exposure": true,
+    "new_component_fitting_labels": false,
+    "used_for_retuning": false
+  }
+}
