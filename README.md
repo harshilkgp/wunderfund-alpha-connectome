@@ -19,14 +19,15 @@ The local workspace contains 48 numbered candidate directories. These are saved 
 
 | Path | Contents |
 |---|---|
-| `submission*/` | Saved Python candidate and helper sources |
-| `runs/` | Research, training, audit and export scripts |
+| `model/` | Selected `submission48` inference source; matching weights are not included |
+| `archive/submission*/` | Saved Python candidate and helper sources |
+| `archive/runs/` | Research, training, audit and export scripts |
 | `docs/submission48/` | Selected saved design, attribution and audit records |
 | `SOURCE_INVENTORY.json` | Candidate source hashes |
 | `examples/streaming_demo.py` | Standalone synthetic causal-processing demonstration |
 | `tests/test_demo.py` | Metric, reset and prefix-causality checks for that demonstration |
 
-This is a **source archive and research case study**, not a packaged pretrained predictor. Competition data, model weights, caches and submission ZIPs are omitted. Archived scripts retain their original relative paths and historical dependencies; several expect artifacts from earlier experiments. Installing dependencies alone does not recreate the leaderboard model.
+This is a **source archive and research case study**, not a packaged pretrained predictor. Competition data, model weights, caches and submission ZIPs are omitted. Archived scripts retain their original relative layout under `archive/` and historical dependencies; several expect artifacts from earlier experiments. Installing dependencies alone does not recreate the leaderboard model.
 
 ## Run the small demonstration
 
@@ -40,7 +41,7 @@ The demonstration uses synthetic data and illustrates sequential state updates a
 
 ## Study or reproduce the archived research
 
-Obtain the official starter pack, data and API utilities through the [competition site](https://wundernn.io/connectome/) under its original terms. `requirements-research.txt` lists major research dependencies, not a locked recreation of every historical environment. Candidate inference also needs its matching saved weight files and the starter's `utils.py` on the Python path. Those artifacts are not included, so full end-to-end retraining and organizer inference are not claimed as verified here.
+Obtain the official starter pack, data and API utilities through the [competition site](https://wundernn.io/connectome/) under its original terms. `requirements-research.txt` lists major research dependencies, not a locked recreation of every historical environment. Candidate inference also needs its matching saved weight files and the starter's `utils.py` on the Python path (`model/` holds the selected inference modules). Those artifacts are not included, so full end-to-end retraining and organizer inference are not claimed as verified here.
 
 The competition data specification includes 20,000-row sequences and warm-up steps 0–98. State must update on every row. The score pools all selected rows globally for each target, clips both targets/predictions to [-2, 2], weights by absolute clipped target, and averages the two correlations; it does not average per-sequence scores.
 

@@ -23,6 +23,6 @@ checkpoints/
 *.dll
 .DS_Store
 
-runs/**/cache/
-runs/**/features/
+archive/runs/**/cache/
+archive/runs/**/features/
 *.csv
